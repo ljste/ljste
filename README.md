@@ -22,46 +22,6 @@
 </p>
 
 <p align="center">
-  Software engineer building across systems, security, aerospace, product engineering, and applied AI.
-  <br>
-  Computer Science at Villanova University with a Cybersecurity minor, B.S. expected May 2027.
-  <br>
-  Local AI enthusiast experimenting with useful on-device models and workflows.
-</p>
-
-<p align="center">
-  <img src="./assets/signal-divider-1.svg" width="100%" alt="Animated analog signal divider">
-</p>
-
-<p>
-  <a href="https://ieeexplore.ieee.org/document/10903785"><img src="./assets/link-research.svg" width="280" alt="IEEE CCWC 2025, read the published paper"></a>
-  <br>
-  <sub><strong>Predicting Mortality and Functional Status Scores of Traumatic Brain Injury Patients using Supervised Machine Learning</strong><br>Evaluated 18 supervised-learning models on a clinical dataset of 300 pediatric TBI patients to predict mortality and functional outcomes.</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/signal-divider-2.svg" width="100%" alt="Animated analog signal divider">
-</p>
-
-<p>
-  <a href="https://github.com/ljste/stowaway"><img src="./assets/link-stowaway.svg" width="280" alt="stowaway, open GitHub repository"></a>
-  <br>
-  <sub>Runs commands in a disposable home directory with deny-by-default filesystem controls.</sub>
-</p>
-
-<p>
-  <a href="https://github.com/ljste/gonuke"><img src="./assets/link-gonuke.svg" width="280" alt="gonuke, open GitHub repository"></a>
-  <br>
-  <sub>Finds and terminates matching processes with dry runs, signals, and confirmation safeguards.</sub>
-</p>
-
-<p>
-  <a href="https://github.com/ljste/rustproxy"><img src="./assets/link-rustproxy.svg" width="280" alt="rustproxy, open GitHub repository"></a>
-  <br>
-  <sub>An asynchronous TCP proxy with bidirectional hex dumps, file logging, and byte totals.</sub>
-</p>
-
-<p align="center">
   <img src="./assets/signal-divider-3.svg" width="100%" alt="Animated analog signal divider">
 </p>
 
